@@ -2,6 +2,8 @@ Minu arduino komplekt dokumentatsioon
 
 1. LED-lamp – Väike tuluke, mis hakkab põlema, kui vool läheb läbi.
 2. Juhtmed – Nendega ühendatakse erinevaid komponente.
+![image](https://github.com/user-attachments/assets/a803ac2d-bfcd-4280-ae30-e8dc219a08f4)
+
 3. Katseplaat – Alus, kuhu saab osad külge panna ilma jootmata.
 4. USB-juhe – Ühendab Arduino arvutiga.
 5. RGB LED – Tuli, mis saab põleda punaselt, roheliselt või siniselt – või kõik korraga.
