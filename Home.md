@@ -33,7 +33,7 @@ Minu arduino komplekt dokumentatsioon
 ## 16. LCD-ekraan – Näitab teksti, näiteks sõnu või numbreid.
 ![image](https://github.com/user-attachments/assets/d0b7303a-393d-44cb-ba7b-d46db6bcade8)
 ## 17. Patareipesa – Hoiab patareisid ja annab voolu edasi.
-18. H-sild – Juhtimisseade, millega saab mootorit pöörata edasi või tagasi.
+## 18. H-sild – Juhtimisseade, millega saab mootorit pöörata edasi või tagasi.
 ![image](https://github.com/user-attachments/assets/94069eb4-c472-473b-b542-009df13f6853)
 ## 19. MOSFET – Transistor, mis aitab juhtida valgust või mootorit.
 ![image](https://github.com/user-attachments/assets/50a2acf7-9d1d-49be-a683-2ad8eb71c9f0)
