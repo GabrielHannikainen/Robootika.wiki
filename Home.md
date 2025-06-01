@@ -4,7 +4,6 @@ Minu arduino komplekt dokumentatsioon
 ![image](https://github.com/user-attachments/assets/c8bfcd15-389c-4135-9fd1-308b8240494a)
 2. Juhtmed – Nendega ühendatakse erinevaid komponente.
 ![image](https://github.com/user-attachments/assets/a0024d63-15b5-4a10-9b58-ab3141be5422)
-
 3. Katseplaat – Alus, kuhu saab osad külge panna ilma jootmata.
 ![image](https://github.com/user-attachments/assets/64e36de8-b33a-4a87-8a51-acce53489d76)
 4. USB-juhe – Ühendab Arduino arvutiga.
