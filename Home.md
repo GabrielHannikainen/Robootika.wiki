@@ -28,7 +28,7 @@ Minu arduino komplekt dokumentatsioon
 ![image](https://github.com/user-attachments/assets/306080df-e7ca-4f04-9764-d56bef63c25d)
 ## 14. Väike servomootor – Saab pöörata täpselt kindla nurga peale.
 ![image](https://github.com/user-attachments/assets/4fcdb10c-bf84-4c17-80a5-44863dfee0ad)
-## 15. Piezo andur – Tunneb ära väikseid puudutusi või lööke.
+## 15. Piezo andur – Heli sumisti.
 ![image](https://github.com/user-attachments/assets/f804e343-560b-4210-8ecc-f621cbcc2b2a)
 ## 16. LCD-ekraan – Näitab teksti, näiteks sõnu või numbreid.
 ![image](https://github.com/user-attachments/assets/d0b7303a-393d-44cb-ba7b-d46db6bcade8)
