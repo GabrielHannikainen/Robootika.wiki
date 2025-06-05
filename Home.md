@@ -21,9 +21,7 @@ Minu arduino komplekt dokumentatsioon
 ## 10. Fototransistor – Tunneb ära valguse ja reageerib sellele.
 ![image](https://github.com/user-attachments/assets/1764fe95-7edf-479f-8d6a-ca3e95f97683)
 ## 11. Temperatuuriandur – Mõõdab, kui soe või külm on.
-m/user-at
 ![imageballs](https://github.com/user-attachments/assets/f1b7f05f-5fcb-4949-a6d2-b7952308d086)
-tachments/assets/dca98f89-2aef-4c27-a09b-d8f151c758b0)
 ## 12. Kaldandur – Tunneb ära, kas asi on kaldu.
 ![image](https://github.com/user-attachments/assets/320ba064-2742-4c8e-9510-29465f7c0bdb)
 ## 13. Väike mootor – Pöörleb, kui talle anda voolu.
